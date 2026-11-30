@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f9f8f1;
+  --color-sand: #f1f1e6;
+  --color-line: #e4e5da;
+  --color-moss: #526e5c;
+  --color-moss-dark: #395945;
+  --color-leaf: #e9ece2;
+  --color-ink: #3d4940;
+  --color-mute: #818981;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
