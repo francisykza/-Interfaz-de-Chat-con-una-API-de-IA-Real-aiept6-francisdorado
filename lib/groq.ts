@@ -1,7 +1,7 @@
 import type { ChatReply, GroqResponse } from "@/types/chat";
 
 export const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
-export const DEFAULT_MODEL = "qwen/qwen3.6-27b";
+export const DEFAULT_MODEL = "qwen/qwen3.8-27b";
 export const SYSTEM_PROMPT =
   "Eres entreluz, un acompañante tranquilo y amable. Responde en español, con calidez y de forma breve.";
 

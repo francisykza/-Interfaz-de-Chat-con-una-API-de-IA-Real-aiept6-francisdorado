@@ -19,7 +19,7 @@ Prototipo de interfaz de chat hecho con **Next.js 16 (App Router)**, **TypeScrip
    ```
    GROQ_API_KEY=gsk_tu_clave
    ```
-   Opcional: `GROQ_MODEL` para elegir el modelo (por defecto `qwen/qwen3.6-27b`).
+   Opcional: `GROQ_MODEL` para elegir el modelo (por defecto `qwen/qwen3.8-27b`).
 4. `npm run dev` y abre http://localhost:3000
 
 El archivo `.env.local` está en el `.gitignore`: la clave nunca se sube a GitHub.
